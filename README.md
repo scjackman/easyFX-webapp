@@ -1,16 +1,16 @@
-# EasyFX 
+# EasyFX
 
-'EasyFX' is a simple web-app for converting between currencies using yfinance.
+'EasyFX' is a simple web app for converting between foreign currencies using live FX rates.
 
 ## Stack
 
-This app utilises a HTML/JS frontend with a Flask backend. The backend utilises the yfinance python library to retrieve live FX rates.
+This app utilises a HTML/JS frontend with a Flask backend. The backend uses yfinance to obtain live FX rate data.
 
 ## Setup and Usage
 
-This app may be deployed directly to Heroku. No config vars are required, although you may explicitly set the following config in deployment settings: 'APP_SETTINGS:config.ProductionConfig'.
+This app is ready to deploy to Heroku.
 
-This app may also be run locally using Flask local hosting. To run locally, use pip install yfinance to install to your venv. 
+This app may also be run locally using Flask local hosting. This requires yfinance is installed in your venv using pip. 
 
 ## Future
 
